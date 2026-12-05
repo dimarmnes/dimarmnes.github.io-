@@ -1,5 +1,255 @@
 [
   {
+    "src": "images/qsl/recibidas/2026/eQSL/20261204_JA7KUY_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261204",
+    "year": "2026",
+    "title": "JA7KUY",
+    "call": "JA7KUY",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261204_KE6FOA_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261204",
+    "year": "2026",
+    "title": "KE6FOA",
+    "call": "KE6FOA",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261130_JH5AVM_15M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261130",
+    "year": "2026",
+    "title": "JH5AVM",
+    "call": "JH5AVM",
+    "band": "15M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261130_PR2PB_40M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261130",
+    "year": "2026",
+    "title": "PR2PB",
+    "call": "PR2PB",
+    "band": "40M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261129_LU5AEA-A_40M_SSB.jpg",
+    "type": "recibidas",
+    "date": "20261129",
+    "year": "2026",
+    "title": "LU5AEA-A",
+    "call": "LU5AEA-A",
+    "band": "40M",
+    "mode": "SSB"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261119_AA4NP_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261119",
+    "year": "2026",
+    "title": "AA4NP",
+    "call": "AA4NP",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261119_KC4RNF_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261119",
+    "year": "2026",
+    "title": "KC4RNF",
+    "call": "KC4RNF",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261119_NR0A_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261119",
+    "year": "2026",
+    "title": "NR0A",
+    "call": "NR0A",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261119_TI4LAS_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261119",
+    "year": "2026",
+    "title": "TI4LAS",
+    "call": "TI4LAS",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261119_WF8E_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261119",
+    "year": "2026",
+    "title": "WF8E",
+    "call": "WF8E",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261116_3E40CDW_15M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261116",
+    "year": "2026",
+    "title": "3E40CDW",
+    "call": "3E40CDW",
+    "band": "15M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261116_3E40CDW_15M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261116",
+    "year": "2026",
+    "title": "3E40CDW",
+    "call": "3E40CDW",
+    "band": "15M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261116_DK5CW_20M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261116",
+    "year": "2026",
+    "title": "DK5CW",
+    "call": "DK5CW",
+    "band": "20M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261116_HP1CDW_15M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261116",
+    "year": "2026",
+    "title": "HP1CDW",
+    "call": "HP1CDW",
+    "band": "15M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261116_KR0ES_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261116",
+    "year": "2026",
+    "title": "KR0ES",
+    "call": "KR0ES",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261116_LU7ODG_20M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261116",
+    "year": "2026",
+    "title": "LU7ODG",
+    "call": "LU7ODG",
+    "band": "20M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261116_N6AIZ_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261116",
+    "year": "2026",
+    "title": "N6AIZ",
+    "call": "N6AIZ",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261115_LU9XJR_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261115",
+    "year": "2026",
+    "title": "LU9XJR",
+    "call": "LU9XJR",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261115_CU8MD_15M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261115",
+    "year": "2026",
+    "title": "CU8MD",
+    "call": "CU8MD",
+    "band": "15M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261115_FG4AO_15M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261115",
+    "year": "2026",
+    "title": "FG4AO",
+    "call": "FG4AO",
+    "band": "15M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261115_KE4IHI_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261115",
+    "year": "2026",
+    "title": "KE4IHI",
+    "call": "KE4IHI",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261115_LU9XJR_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261115",
+    "year": "2026",
+    "title": "LU9XJR",
+    "call": "LU9XJR",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261115_LW8EMD_20M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261115",
+    "year": "2026",
+    "title": "LW8EMD",
+    "call": "LW8EMD",
+    "band": "20M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261115_ON4KST_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261115",
+    "year": "2026",
+    "title": "ON4KST",
+    "call": "ON4KST",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261115_ON6AA_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261115",
+    "year": "2026",
+    "title": "ON6AA",
+    "call": "ON6AA",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
     "src": "images/qsl/recibidas/2026/eQSL/20261110_LU2DGV_40M_SSB.jpg",
     "type": "recibidas",
     "date": "20261110",
@@ -40,6 +290,16 @@
     "mode": "FT8"
   },
   {
+    "src": "images/qsl/recibidas/2026/eQSL/20261109_N2RJ_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261109",
+    "year": "2026",
+    "title": "N2RJ",
+    "call": "N2RJ",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
     "src": "images/qsl/recibidas/2026/20261108_LU2AOZ_40M_SSB.jpg",
     "type": "recibidas",
     "date": "20261108",
@@ -58,6 +318,16 @@
     "call": "N3FMC",
     "band": "10M",
     "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261103_ZZ5UNO_40M_SSB.jpg",
+    "type": "recibidas",
+    "date": "20261103",
+    "year": "2026",
+    "title": "ZZ5UNO",
+    "call": "ZZ5UNO",
+    "band": "40M",
+    "mode": "SSB"
   },
   {
     "src": "images/qsl/recibidas/2026/eQSL/20261029_LW3EFV_40M_SSB.jpg",
@@ -136,6 +406,16 @@
     "year": "2026",
     "title": "EE5R",
     "call": "EE5R",
+    "band": "10M",
+    "mode": "SSB"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/eQSL/20261025_F4GHN_10M_SSB.jpg",
+    "type": "recibidas",
+    "date": "20261025",
+    "year": "2026",
+    "title": "F4GHN",
+    "call": "F4GHN",
     "band": "10M",
     "mode": "SSB"
   },
@@ -6506,6 +6786,16 @@
     "year": "2025",
     "title": "LU2HDT",
     "call": "LU2HDT",
+    "band": "40M",
+    "mode": "SSB"
+  },
+  {
+    "src": "images/qsl/recibidas/2025/20251005_CX6TU_40M_SSB.jpg",
+    "type": "recibidas",
+    "date": "20251005",
+    "year": "2025",
+    "title": "CX6TU",
+    "call": "CX6TU",
     "band": "40M",
     "mode": "SSB"
   },
@@ -29056,6 +29346,16 @@
     "year": "2024",
     "title": "BY1RX",
     "call": "BY1RX",
+    "band": "20M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2024/20240126_FK8HM_20M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20240126",
+    "year": "2024",
+    "title": "FK8HM",
+    "call": "FK8HM",
     "band": "20M",
     "mode": "FT8"
   },

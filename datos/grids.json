@@ -3,7 +3,7 @@
     {
       "locator": "GG22",
       "place": "GG22",
-      "qsos": 64,
+      "qsos": 65,
       "confirmed": true,
       "calls": [
         "LU5IBR",
@@ -121,7 +121,7 @@
     {
       "locator": "FF96",
       "place": "FF96",
-      "qsos": 42,
+      "qsos": 43,
       "confirmed": true,
       "calls": [
         "LU3FCA",
@@ -193,7 +193,7 @@
     {
       "locator": "GF25",
       "place": "GF25",
-      "qsos": 34,
+      "qsos": 35,
       "confirmed": true,
       "calls": [
         "CX1TH",
@@ -216,7 +216,8 @@
         "CX3DMP",
         "CX3TH",
         "CX1S",
-        "CW4C"
+        "CW4C",
+        "CX7RM"
       ],
       "modes": [
         "FM",
@@ -360,7 +361,7 @@
     {
       "locator": "GF05",
       "place": "GF05",
-      "qsos": 593,
+      "qsos": 603,
       "confirmed": true,
       "calls": [
         "LW3EFV",
@@ -678,7 +679,14 @@
         "LU2AOG",
         "LU8EJH",
         "LU5DMT",
-        "LW8EMD"
+        "LW8EMD",
+        "LT4YOTA",
+        "LT60D",
+        "LU1DEB",
+        "LT7EA",
+        "LU5AEA/A",
+        "LU7EO",
+        "LS1E"
       ],
       "modes": [
         "SSB",
@@ -747,7 +755,7 @@
     {
       "locator": "GG02",
       "place": "GG02",
-      "qsos": 31,
+      "qsos": 34,
       "confirmed": true,
       "calls": [
         "LU9LTG",
@@ -764,7 +772,8 @@
         "LU9GCI",
         "LU4GF",
         "LU1LBR",
-        "LU1GFH"
+        "LU1GFH",
+        "LU4GF/GA"
       ],
       "modes": [
         "SSB",
@@ -870,7 +879,7 @@
     {
       "locator": "GF06",
       "place": "GF06",
-      "qsos": 32,
+      "qsos": 33,
       "confirmed": true,
       "calls": [
         "LU5JB",
@@ -890,7 +899,8 @@
         "LU1JGU",
         "LU1JMC",
         "LT2JP",
-        "LU2JG"
+        "LU2JG",
+        "LU2JP"
       ],
       "modes": [
         "SSB",
@@ -915,7 +925,7 @@
     {
       "locator": "GF08",
       "place": "GF08",
-      "qsos": 21,
+      "qsos": 22,
       "confirmed": true,
       "calls": [
         "LU5JMH",
@@ -975,7 +985,7 @@
     {
       "locator": "FF98",
       "place": "FF98",
-      "qsos": 27,
+      "qsos": 28,
       "confirmed": true,
       "calls": [
         "LU1JKN",
@@ -994,7 +1004,8 @@
         "LU3FGG",
         "LU5FCI",
         "LU3JAR",
-        "LU2FEL"
+        "LU2FEL",
+        "LU2JS"
       ],
       "modes": [
         "SSB",
@@ -1029,7 +1040,7 @@
     {
       "locator": "FG60",
       "place": "FG60",
-      "qsos": 14,
+      "qsos": 15,
       "confirmed": true,
       "calls": [
         "LU7SCB",
@@ -1171,7 +1182,7 @@
     {
       "locator": "GG66",
       "place": "GG66",
-      "qsos": 54,
+      "qsos": 55,
       "confirmed": true,
       "calls": [
         "PY2WC",
@@ -1219,7 +1230,8 @@
         "PY2DPM",
         "PY2WRA",
         "PY2MER",
-        "PR2AO"
+        "PR2AO",
+        "PR2PB"
       ],
       "modes": [
         "FT8",
@@ -1230,7 +1242,7 @@
     {
       "locator": "FF55",
       "place": "FF55",
-      "qsos": 9,
+      "qsos": 10,
       "confirmed": true,
       "calls": [
         "LU9MLR",
@@ -1397,7 +1409,7 @@
     {
       "locator": "GF12",
       "place": "GF12",
-      "qsos": 63,
+      "qsos": 64,
       "confirmed": true,
       "calls": [
         "LW7DYP",
@@ -1534,7 +1546,7 @@
     {
       "locator": "FF78",
       "place": "FF78",
-      "qsos": 62,
+      "qsos": 63,
       "confirmed": true,
       "calls": [
         "LU8HRP",
@@ -2394,7 +2406,7 @@
     {
       "locator": "PM95",
       "place": "PM95",
-      "qsos": 21,
+      "qsos": 23,
       "confirmed": true,
       "calls": [
         "JA1BUL",
@@ -2415,7 +2427,9 @@
         "JO1WXO",
         "JE2NRP",
         "JM1XCW",
-        "JF1EHM"
+        "JF1EHM",
+        "JH1APK",
+        "JH1SJN"
       ],
       "modes": [
         "FT8",
@@ -2936,7 +2950,7 @@
     {
       "locator": "FK94",
       "place": "FK94",
-      "qsos": 8,
+      "qsos": 9,
       "confirmed": true,
       "calls": [
         "FM5WS",
@@ -2945,7 +2959,8 @@
         "TO5A",
         "J69DS",
         "FM8QR",
-        "TO2M"
+        "TO2M",
+        "FM4TI"
       ],
       "modes": [
         "SSB",
@@ -3430,11 +3445,12 @@
     {
       "locator": "IN70",
       "place": "IN70",
-      "qsos": 5,
+      "qsos": 6,
       "confirmed": true,
       "calls": [
         "AO100RADIO",
         "ED1R",
+        "EE4M",
         "EA4IFI"
       ],
       "modes": [
@@ -3770,7 +3786,7 @@
     {
       "locator": "FF94",
       "place": "FF94",
-      "qsos": 20,
+      "qsos": 21,
       "confirmed": true,
       "calls": [
         "LU3EZH",
@@ -3782,7 +3798,8 @@
         "LP4E",
         "LU4EZ",
         "LW6DIO",
-        "LR1WWA"
+        "LR1WWA",
+        "LU5DJE/D"
       ],
       "modes": [
         "SSB",
@@ -4208,7 +4225,7 @@
     {
       "locator": "IN80",
       "place": "IN80",
-      "qsos": 16,
+      "qsos": 15,
       "confirmed": true,
       "calls": [
         "EA4AAI",
@@ -4221,7 +4238,6 @@
         "EA4TX",
         "EG4WWA",
         "EA4AOC",
-        "EE4M",
         "EG30URW",
         "EE5R",
         "EA4HSP"
@@ -5606,16 +5622,18 @@
     {
       "locator": "FK96",
       "place": "FK96",
-      "qsos": 3,
+      "qsos": 4,
       "confirmed": true,
       "calls": [
         "FG/F6GWV",
         "FG/F6HMQ",
-        "TO3Z"
+        "TO3Z",
+        "FG4AO"
       ],
       "modes": [
         "SSB",
-        "MFSK"
+        "MFSK",
+        "FT8"
       ]
     },
     {
@@ -6903,12 +6921,13 @@
     {
       "locator": "GH14",
       "place": "GH14",
-      "qsos": 6,
+      "qsos": 7,
       "confirmed": true,
       "calls": [
         "PY9AA",
         "ZV9MT",
-        "PU9PED"
+        "PU9PED",
+        "PY9GG"
       ],
       "modes": [
         "FT8",
@@ -7762,16 +7781,18 @@
     {
       "locator": "QM08",
       "place": "QM08",
-      "qsos": 3,
+      "qsos": 4,
       "confirmed": true,
       "calls": [
         "JH7MQD",
         "JG7LBN",
-        "JA7QVI"
+        "JA7QVI",
+        "JA7KUY"
       ],
       "modes": [
         "SSB",
-        "MFSK"
+        "MFSK",
+        "FT8"
       ]
     },
     {
@@ -11691,10 +11712,11 @@
     {
       "locator": "PM94",
       "place": "PM94",
-      "qsos": 1,
+      "qsos": 2,
       "confirmed": true,
       "calls": [
-        "JE2UFF"
+        "JE2UFF",
+        "JA2ING"
       ],
       "modes": [
         "FT8"
@@ -14409,7 +14431,7 @@
     {
       "locator": "LH43",
       "place": "LH43",
-      "qsos": 1,
+      "qsos": 2,
       "confirmed": true,
       "calls": [
         "5R8IC"
@@ -15766,7 +15788,7 @@
       "locator": "EM00",
       "place": "EM00",
       "qsos": 1,
-      "confirmed": false,
+      "confirmed": true,
       "calls": [
         "K5TR"
       ],
@@ -15923,7 +15945,7 @@
       "locator": "EM46",
       "place": "EM46",
       "qsos": 1,
-      "confirmed": false,
+      "confirmed": true,
       "calls": [
         "KB9ELS"
       ],
@@ -15932,18 +15954,66 @@
       ]
     },
     {
-      "locator": "EN20",
-      "place": "EN20",
+      "locator": "EO20",
+      "place": "EO20",
       "qsos": 1,
-      "confirmed": false,
+      "confirmed": true,
       "calls": [
         "VE4RA/P"
       ],
       "modes": [
         "FT8"
       ]
+    },
+    {
+      "locator": "PM73",
+      "place": "PM73",
+      "qsos": 1,
+      "confirmed": true,
+      "calls": [
+        "JH5AVM"
+      ],
+      "modes": [
+        "FT8"
+      ]
+    },
+    {
+      "locator": "EJ79",
+      "place": "EJ79",
+      "qsos": 1,
+      "confirmed": false,
+      "calls": [
+        "TI3ESG"
+      ],
+      "modes": [
+        "FT8"
+      ]
+    },
+    {
+      "locator": "CM97",
+      "place": "CM97",
+      "qsos": 1,
+      "confirmed": true,
+      "calls": [
+        "KE6FOA"
+      ],
+      "modes": [
+        "FT8"
+      ]
+    },
+    {
+      "locator": "GH98",
+      "place": "GH98",
+      "qsos": 1,
+      "confirmed": true,
+      "calls": [
+        "PY6VB"
+      ],
+      "modes": [
+        "FT8"
+      ]
     }
   ],
-  "total": 5341,
-  "located": 5251
+  "total": 5380,
+  "located": 5288
 }
