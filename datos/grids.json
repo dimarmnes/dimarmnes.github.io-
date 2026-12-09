@@ -742,7 +742,7 @@
     {
       "locator": "FG73",
       "place": "FG73",
-      "qsos": 10,
+      "qsos": 11,
       "confirmed": true,
       "calls": [
         "LU7KBW",
@@ -3506,7 +3506,7 @@
     {
       "locator": "FF75",
       "place": "FF75",
-      "qsos": 67,
+      "qsos": 68,
       "confirmed": true,
       "calls": [
         "LU9SMG",
@@ -16040,6 +16040,6 @@
       ]
     }
   ],
-  "total": 5413,
-  "located": 5315
+  "total": 5415,
+  "located": 5317
 }

@@ -1,5 +1,5 @@
 {
-  "total": 5413,
+  "total": 5415,
   "totalPages": 417,
   "pages": [
     {
@@ -326,6 +326,7 @@
         },
         {
           "gridsquare": "GF05TF",
+          "qsl_rcvd": "Y",
           "rst_rcvd": "57",
           "submode": "LSB",
           "mode": "SSB",
@@ -339,6 +340,7 @@
         },
         {
           "gridsquare": "GF11EX",
+          "qsl_rcvd": "Y",
           "rst_rcvd": "59",
           "submode": "LSB",
           "mode": "SSB",
@@ -498,6 +500,7 @@
           "new_dxcc": false
         },
         {
+          "qsl_rcvd": "Y",
           "rst_rcvd": "59",
           "submode": "LSB",
           "mode": "SSB",
@@ -583,6 +586,32 @@
           "band": "40m",
           "qso_date": "20261208",
           "time_on": "225512",
+          "new_dxcc": false
+        },
+        {
+          "gridsquare": "FG73JD",
+          "rst_rcvd": "59",
+          "submode": "LSB",
+          "mode": "SSB",
+          "rst_sent": "59",
+          "dxcc": "100",
+          "call": "LU4KC",
+          "band": "40m",
+          "qso_date": "20261209",
+          "time_on": "220713",
+          "new_dxcc": false
+        },
+        {
+          "gridsquare": "FF75QQ",
+          "rst_rcvd": "59",
+          "submode": "LSB",
+          "mode": "SSB",
+          "rst_sent": "59",
+          "dxcc": "100",
+          "call": "LU5RC",
+          "band": "40m",
+          "qso_date": "20261209",
+          "time_on": "232549",
           "new_dxcc": false
         }
       ]

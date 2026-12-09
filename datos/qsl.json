@@ -1,5 +1,45 @@
 [
   {
+    "src": "images/qsl/recibidas/2026/20261209_IK3ABY_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261209",
+    "year": "2026",
+    "title": "IK3ABY",
+    "call": "IK3ABY",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261208_LU1JSL-L_40M_SSB.jpg",
+    "type": "recibidas",
+    "date": "20261208",
+    "year": "2026",
+    "title": "LU1JSL-L",
+    "call": "LU1JSL-L",
+    "band": "40M",
+    "mode": "SSB"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261206_L76DK_40M_SSB.jpg",
+    "type": "recibidas",
+    "date": "20261206",
+    "year": "2026",
+    "title": "L76DK",
+    "call": "L76DK",
+    "band": "40M",
+    "mode": "SSB"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261206_LU6DBM_40M_SSB.jpg",
+    "type": "recibidas",
+    "date": "20261206",
+    "year": "2026",
+    "title": "LU6DBM",
+    "call": "LU6DBM",
+    "band": "40M",
+    "mode": "SSB"
+  },
+  {
     "src": "images/qsl/recibidas/2026/eQSL/20261204_JA7KUY_10M_FT8.jpg",
     "type": "recibidas",
     "date": "20261204",
