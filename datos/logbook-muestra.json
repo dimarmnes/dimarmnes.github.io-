@@ -151,6 +151,7 @@
         },
         {
           "gridsquare": "GF48AO",
+          "lotw_qsl_rcvd": "Y",
           "rst_rcvd": "59",
           "submode": "LSB",
           "mode": "SSB",
@@ -234,6 +235,8 @@
         },
         {
           "gridsquare": "GG22BP",
+          "lotw_qsl_rcvd": "Y",
+          "eqsl_qsl_rcvd": "Y",
           "rst_rcvd": "59",
           "submode": "LSB",
           "mode": "SSB",
@@ -531,6 +534,8 @@
       "records": [
         {
           "gridsquare": "FH17LV",
+          "lotw_qsl_rcvd": "Y",
+          "eqsl_qsl_rcvd": "Y",
           "rst_rcvd": "+02",
           "mode": "FT8",
           "rst_sent": "-15",
@@ -542,6 +547,8 @@
           "new_dxcc": false
         },
         {
+          "gridsquare": "FK78QK",
+          "lotw_qsl_rcvd": "Y",
           "rst_rcvd": "-19",
           "mode": "FT8",
           "rst_sent": "-19",
@@ -565,6 +572,8 @@
           "new_dxcc": false
         },
         {
+          "gridsquare": "FK78QK",
+          "lotw_qsl_rcvd": "Y",
           "rst_rcvd": "-03",
           "mode": "FT8",
           "rst_sent": "-17",

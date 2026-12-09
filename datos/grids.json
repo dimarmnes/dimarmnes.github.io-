@@ -11169,13 +11169,14 @@
     {
       "locator": "FK78",
       "place": "FK78",
-      "qsos": 4,
+      "qsos": 6,
       "confirmed": true,
       "calls": [
         "KP4RGC",
         "KP4MAQ",
         "KP4COD",
-        "KP4NTS"
+        "KP4NTS",
+        "VP2V/WE9G"
       ],
       "modes": [
         "FT8",
@@ -16041,5 +16042,5 @@
     }
   ],
   "total": 5415,
-  "located": 5317
+  "located": 5319
 }
