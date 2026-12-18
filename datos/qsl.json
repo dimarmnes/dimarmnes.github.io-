@@ -1,5 +1,95 @@
 [
   {
+    "src": "images/qsl/recibidas/2026/20261217_LU7ALF_40M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261217",
+    "year": "2026",
+    "title": "LU7ALF",
+    "call": "LU7ALF",
+    "band": "40M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261215_LU4JRD_40M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261215",
+    "year": "2026",
+    "title": "LU4JRD",
+    "call": "LU4JRD",
+    "band": "40M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261214_F4JIS_20M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261214",
+    "year": "2026",
+    "title": "F4JIS",
+    "call": "F4JIS",
+    "band": "20M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261214_PY5QR_40M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261214",
+    "year": "2026",
+    "title": "PY5QR",
+    "call": "PY5QR",
+    "band": "40M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261213_CX1DW_40M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261213",
+    "year": "2026",
+    "title": "CX1DW",
+    "call": "CX1DW",
+    "band": "40M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261212_LU7FM_40M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261212",
+    "year": "2026",
+    "title": "LU7FM",
+    "call": "LU7FM",
+    "band": "40M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261210_LU2EH_40M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261210",
+    "year": "2026",
+    "title": "LU2EH",
+    "call": "LU2EH",
+    "band": "40M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261210_LU6DRN_40M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261210",
+    "year": "2026",
+    "title": "LU6DRN",
+    "call": "LU6DRN",
+    "band": "40M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261210_PY1GB_40M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261210",
+    "year": "2026",
+    "title": "PY1GB",
+    "call": "PY1GB",
+    "band": "40M",
+    "mode": "FT8"
+  },
+  {
     "src": "images/qsl/recibidas/2026/20261209_IK3ABY_10M_FT8.jpg",
     "type": "recibidas",
     "date": "20261209",
@@ -8,6 +98,16 @@
     "call": "IK3ABY",
     "band": "10M",
     "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261209_LU1ER_40M_SSB.jpg",
+    "type": "recibidas",
+    "date": "20261209",
+    "year": "2026",
+    "title": "LU1ER",
+    "call": "LU1ER",
+    "band": "40M",
+    "mode": "SSB"
   },
   {
     "src": "images/qsl/recibidas/2026/20261208_LU1JSL-L_40M_SSB.jpg",
@@ -20,12 +120,52 @@
     "mode": "SSB"
   },
   {
+    "src": "images/qsl/recibidas/2026/20261207_LU1IBC_40M_SSB.jpg",
+    "type": "recibidas",
+    "date": "20261207",
+    "year": "2026",
+    "title": "LU1IBC",
+    "call": "LU1IBC",
+    "band": "40M",
+    "mode": "SSB"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261207_LU9IAJ_40M_SSB.jpg",
+    "type": "recibidas",
+    "date": "20261207",
+    "year": "2026",
+    "title": "LU9IAJ",
+    "call": "LU9IAJ",
+    "band": "40M",
+    "mode": "SSB"
+  },
+  {
     "src": "images/qsl/recibidas/2026/20261206_L76DK_40M_SSB.jpg",
     "type": "recibidas",
     "date": "20261206",
     "year": "2026",
     "title": "L76DK",
     "call": "L76DK",
+    "band": "40M",
+    "mode": "SSB"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261206_LU2DTO_40M_SSB.jpg",
+    "type": "recibidas",
+    "date": "20261206",
+    "year": "2026",
+    "title": "LU2DTO",
+    "call": "LU2DTO",
+    "band": "40M",
+    "mode": "SSB"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261206_LU3JAR_40M_SSB.jpg",
+    "type": "recibidas",
+    "date": "20261206",
+    "year": "2026",
+    "title": "LU3JAR",
+    "call": "LU3JAR",
     "band": "40M",
     "mode": "SSB"
   },
@@ -56,6 +196,16 @@
     "year": "2026",
     "title": "KE6FOA",
     "call": "KE6FOA",
+    "band": "10M",
+    "mode": "FT8"
+  },
+  {
+    "src": "images/qsl/recibidas/2026/20261203_WD9IQN_10M_FT8.jpg",
+    "type": "recibidas",
+    "date": "20261203",
+    "year": "2026",
+    "title": "WD9IQN",
+    "call": "WD9IQN",
     "band": "10M",
     "mode": "FT8"
   },
