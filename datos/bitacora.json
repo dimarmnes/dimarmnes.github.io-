@@ -76,5 +76,13 @@
     "titulo": "Mi primera antena de HF",
     "texto": "Quedó lista mi primera antena de HF: un fan dipolo que construí para las bandas de 40, 20 y 10 metros. Después de preparar el mástil y trabajar en el patio, por fin tenía cómo poner el FT-747GX en el aire. Faltaba hacer el primer contacto.",
     "imagen": "images/estacion/sh_fan_dipole.jpg"
+  },
+  {
+    "fecha": "2026-12-18",
+    "categoria": "Estación",
+    "titulo": "Para verte mejor",
+    "texto": "Agregué un tercer monitor a la estación. Ahora hay un poco más de información a la vista.",
+    "imagen": "images/bitacora/tercer-monitor.webp",
+    "pie_imagen": "nuevo monitor"
   }
 ]
